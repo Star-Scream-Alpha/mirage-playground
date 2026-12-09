@@ -1,0 +1,26 @@
+# environments
+.venv/
+.venv-*/
+venv/
+# downloaded at setup (official source, checksum-verified): never committed
+models/*
+!models/README.md
+# optional benchmark photos fetched from cocodataset.org
+samples/coco_*.jpg
+# caches, logs, local artefacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.smoke-test.log
+*.log
+.DS_Store
+ui-shots/
+# recordings / captures the app may save if you move them here
+*.webm
+*.mp4
+mirage-annotated-*.png
+mirage-dashboard-*.png
+mirage-frame-*.json
+# secrets (none are needed by this project)
+.env
+.env.*
