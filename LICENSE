@@ -19,9 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
--------------------------------------------------------------------------------
-The MIT License above covers the original source code and documentation of
-MIRAGE PLAYGROUND only. Third-party components keep their own licenses; see
-THIRD_PARTY_NOTICES.md. In particular the Mirage model weights and the Cactus
-engine are NOT part of this repository and are NOT covered by this license.
